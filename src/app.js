@@ -15,6 +15,9 @@ app.use(cors({
   origin: [
     process.env.FRONTEND_URL || 'http://localhost:3000',
     'https://de-melody-beats.vercel.app',
+    'https://de-melody-beats-git-master-melodybeatschorale-8987.vercel.app',
+    'https://de-melody-beats-2jz3lgzox-melodybeatschorale-8987.vercel.app',
+    'https://www.demelodybeats.com',
     'http://localhost:3000',
   ],
   credentials: true,
